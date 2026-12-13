@@ -31,7 +31,11 @@ class UberSupplierLocator:
     DESCRIPTION = (By.XPATH, "//textarea[@type='textarea']")
     SUBMIT_AND_CLAIM = (By.XPATH, "//button[text()= 'Submit & Claim']")
     TOASTER = (By.XPATH, "//div[@data-baseweb='toaster']")
-    DRIVER = (By.XPATH, "//span[@data-testid='header-nav-/drivers']")
+    # DRIVER = (By.XPATH, "//span[@data-testid='header-nav-/drivers']")
+    DRIVER = (By.XPATH, "//span[text()='Drivers']")
+
+        # (By.XPATH, "//span[@data-testid='header-nav-/drivers']")
+
     ADD_DRIVER = (By.XPATH, "//button[@data-testid='add-driver-button']")
     # ADD_DRIVER = (By.XPATH, "//button[text()='Add driver']")
 
@@ -39,7 +43,8 @@ class UberSupplierLocator:
     ADD_EMAIL_ID = (By.XPATH, "//input[@aria-label='email-input']")
     FIRST_NAME = (By.XPATH, "//input[@aria-label='first-name-input']")
     LAST_NAME = (By.XPATH, "//input[@aria-label='last-name-input']")
-    ADD_NEW_DRIVER = (By.XPATH, "//button[@aria-label='Add driver']")
+    ADD_NEW_DRIVER = (By.XPATH, "//button[@data-testid='submit-driver-button']")
+    # ADD_NEW_DRIVER = (By.XPATH, "//button[@aria-label='Add driver']")
     VEHICLE_VIEW = (By.XPATH, "//div[text()='3 vehicles']")
     VEHICLES_TAB = (By.XPATH, "//span[@data-testid='header-nav-/vehicles']")
     ADD_VEHICLE_VO = (By.XPATH, "//button[@data-testid='add-vehicle-button']")

@@ -3,6 +3,8 @@ from config.config_reader import ConfigReader
 from utilities import client
 from utilities.json_reader import JsonReader
 from utilities.test_data_generator import generate_vehicle_name
+from pages.uber_pages.uber_verification import UberVerification
+
 
 
 class Ubersuppimpl():
@@ -29,8 +31,29 @@ class Ubersuppimpl():
     #     uber_page_email_enter = uberpage(client.driver)
     #     uber_page_email_enter.uber_page(username)
 
+    def uber_page_email1(self, client):
+        login_data = JsonReader.get_data(
+            "uber_login.json",
+            "login_data"
+        )
 
+        uber_page_email_enter = uberpage(client.driver)
 
+        uber_page_email_enter.uber_page(
+            login_data["email"]
+        )
+
+    def uber_page_password1(self, client):
+        login_data = JsonReader.get_data(
+            "uber_login.json",
+            "login_data"
+        )
+
+        uber_page_password_enter = uberpage(client.driver)
+
+        uber_page_password_enter.enter_password(
+            login_data["password"]
+        )
 
 
 
@@ -134,9 +157,17 @@ class Ubersuppimpl():
     #     page = uberpage(client.driver)
     #     page.verify_vehicle_added()
 
+    # def verify_vehicle_added(self, client):
+    #     page = uberpage(client.driver)
+    #     page.verify_vehicle_added(client.vehicle_name)
+
+    def verify_driver_added(self, client):
+        verification = UberVerification(client.driver)
+        verification.verify_driver_added()
+
     def verify_vehicle_added(self, client):
-        page = uberpage(client.driver)
-        page.verify_vehicle_added(client.vehicle_name)
+        verification = UberVerification(client.driver)
+        verification.verify_vehicle_added(client.vehicle_name)
 
     def click_on_tickets(self,client):
         page = uberpage(client.driver)

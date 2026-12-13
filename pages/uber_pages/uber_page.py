@@ -144,3 +144,12 @@ class uberpage(BasePage):
 
     def click_vehicles(self):
         self.click(UberSupplierLocator.VEHICLES)
+
+    def scroll_to_bottom(self):
+        print("Scrolling Uber Supplier page to bottom")
+
+        super().scroll_to_bottom()
+
+        print("Successfully scrolled to bottom")
+
+

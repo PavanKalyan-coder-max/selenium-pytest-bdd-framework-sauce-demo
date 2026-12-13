@@ -10,6 +10,7 @@ from pytest_bdd import parsers
 # scenarios("../features/heroku_features/alert.feature")
 # scenarios("../features/uber_feature/uber_login.feature")
 scenarios("../features/uber_feature/Drivers_tab.feature")
+
 # scenarios("../features/uber_feature")
 
 # scenarios("../features/clario_feature/create_account2.feature")
@@ -76,7 +77,7 @@ def click_on_password_option(client):
 @when("User clicks on next button")
 def click_next(client):
     client.ubersupplier_stepimpl.click_next_button(client)
-    time.sleep(4)
+    time.sleep(6)
 
 
 
@@ -189,6 +190,8 @@ def enter_first_name_impl(client):
 @when("User enters last name")
 def enter_last_name_impl(client):
     client.sidebar_about_stepimpl.enter_last_name_impl(client)
+    time.sleep(5)
+
 
 
 @when("User enters phone number")
