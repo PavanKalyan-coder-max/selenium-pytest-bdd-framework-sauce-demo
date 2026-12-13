@@ -1,1 +1,4 @@
 Learning Git and CI/CD in my Selenium framework
+
+Practicing Git feature branches and commits.
+
